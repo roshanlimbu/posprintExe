@@ -1,0 +1,14 @@
+{
+  "PrinterName": "POS-76",
+  "ListenPort": 9111,
+  "AutoCut": true,
+  "OpenCashDrawer": false,
+  "CharacterEncoding": 437,
+  "ReceiptWidth": 42,
+  "LogRequests": true,
+  "ApiToken": "",
+  "AllowedOrigins": [
+    "https://nepalihms.needtechnosoft.com"
+  ],
+  "IdempotencyWindowMinutes": 10
+}
